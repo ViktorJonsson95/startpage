@@ -2,6 +2,8 @@
 
 A customizable dashboard built with React, TypeScript and React Grid Layout.
 
+![Startpage dashboard with clock, search, bookmarks and tasks](docs/portfolio-preview.webp)
+
 The goal of this project is to replace the traditional browser start page with a widget-based dashboard where every widget can be moved, resized and configured independently.
 
 ---
